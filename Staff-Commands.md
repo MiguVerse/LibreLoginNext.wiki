@@ -1,47 +1,51 @@
-# LibrePremium
-`/librelogin <subcommand>` - Needs subcommand - Permission per subcommand
+# libreloginnext
+`/libreloginnext <subcommand>` - Needs subcommand - Permission per subcommand
 
 ## Reload
-`/librelogin reload <subcommand>` - Needs subcommand - Permission per subcommand
+`/libreloginnext reload <subcommand>` - Needs subcommand - Permission per subcommand
 
 ### Configuration
-`/librelogin reload configuration` - Reloads the configuration - **librepremium.reload.configuration**
+`/libreloginnext reload configuration` - Reloads the configuration - **libreloginnext.reload.configuration**
 
 ### Messsages
-`/librelogin reload messages` - Reload the messages - **librepremium.reload.messages**
+`/libreloginnext reload messages` - Reload the messages - **libreloginnext.reload.messages**
 
 ## User
-`/librelogin user <subcommand>` - Needs subcommand - Permission per subcommand
+`/libreloginnext user <subcommand>` - Needs subcommand - Permission per subcommand
 
 ### Info
-`/librelogin user info <name>` - Shows information (UUID, Premium UUID, Join Date and Last Seen) about user - **librepremium.user.info**
+`/libreloginnext user info <name>` - Shows information (UUID, Premium UUID, Join Date and Last Seen) about user - **libreloginnext.user.info**
 
 ### Migrate
-`/librelogin user migrate <name> <newName>` - Migrates data to a new name, disables autologin if it was enabled. - **librepremium.user.migrate**
+`/libreloginnext user migrate <name> <newName>` - Migrates data to a new name, disables autologin if it was enabled. - **libreloginnext.user.migrate**
 
 ### Unregister
-`/librelogin user unregister <name>` - Unregisters the user, if someone registers on this name again, they will keep the stuff (inventories, plugin data, etc.) from the old player. - **librepremium.user.unregister**
+`/libreloginnext user unregister <name>` - Unregisters the user, if someone registers on this name again, they will keep the stuff (inventories, plugin data, etc.) from the old player. - **libreloginnext.user.unregister**
 
 ### Delete
-`/librelogin user delete <name>` - Deletes the user. **WARNING: IF YOU DELETE AN USER, THEIR DATA WILL BE LOST FOREVER. CONSIDER USING UNREGISTER INSTEAD** - **librepremium.user.delete**
+`/libreloginnext user delete <name>` - Deletes the user. **WARNING: IF YOU DELETE AN USER, THEIR DATA WILL BE LOST FOREVER. CONSIDER USING UNREGISTER INSTEAD** - **libreloginnext.user.delete**
 
 ### Premium
-`/librelogin user premium <name>` - Enables autologin for a player - **librepremium.user.premium**
+`/libreloginnext user premium <name>` - Enables autologin for a player - **libreloginnext.user.premium**
 
 ### Cracked
-`/librelogin user cracked <name>` - Disables autologin for a player - **librepremium.user.cracked**
+`/libreloginnext user cracked <name>` - Disables autologin for a player - **libreloginnext.user.cracked**
 
 ### Register
-`/librelogin user register <name> <password>` - Registers an user with the specified name and password - **librepremium.user.register**
+`/libreloginnext user register <name> <password>` - Registers an user with the specified name and password - **libreloginnext.user.register**
 
 ### Login
-`/librelogin user login <name>` - Logs in the supplied user (assuming the user is online and unauthorized) - **librepremium.user.login**
+`/libreloginnext user login <name>` - Logs in the supplied user (assuming the user is online and unauthorized) - **libreloginnext.user.login**
 
 ### 2FAOff
-`/librelogin user 2faoff <name>` - Disables the user's 2FA - **librepremium.user.2faoff**
+`/libreloginnext user 2faoff <name>` - Disables the user's 2FA - **libreloginnext.user.2faoff**
 
 ### PassChange
-`/librelogin user pass-change <name> <password>` - Changes the user's password - **librepremium.user.pass-change**
+`/libreloginnext user pass-change <name> <password>` - Changes the user's password - **libreloginnext.user.pass-change**
 
 ### Alts
-`/librelogin user alts <name>` - Shows other accounts that use the same IP, beware that in some cases even entire villages (consisting of hundreds of people) can have the same IP. - **librelogin.user.alts**
+`/libreloginnext user alts <name>` - Shows other accounts that use the same IP, beware that in some cases even entire villages (consisting of hundreds of people) can have the same IP. - **libreloginnext.user.alts**
+
+> The libreloginnext. permission node was changed from librepremium in version 0.25.1, if using older versions, use librepremium. instead
+> For Alts it doesn't changed because it was added prior to the rename, in that case use libreloginnext.user.alts
+> If you don't understand what this means, you probably don't need to care about it and just add both permission nodes to be safe (It's a workaround but for casual people it should be fine)

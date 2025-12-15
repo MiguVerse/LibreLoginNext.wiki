@@ -1,7 +1,7 @@
-LibreLogin offers a session system.
+LibreLoginNext offers a session system.
 
 ## What does this mean?
-When a player connects to the server, LibreLogin will create a session for them. If they connect again from the same IP in the configured time interval, LibreLogin will not ask them to authenticate again.
+When a player connects to the server, LibreLoginNext will create a session for them. If they connect again from the same IP in the configured time interval, LibreLoginNext will not ask them to authenticate again.
 
 ## Configuring the session system
 You can configure how long the session lasts in this section:

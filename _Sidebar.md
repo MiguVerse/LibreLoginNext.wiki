@@ -1,3 +1,7 @@
+## Getting Started
+  - [[Home]]
+  - [[Installation]]
+  - [[Configuring Servers]]
 ## Features
   - [[Name Validation]]
   - [[Auto Login]]
@@ -11,16 +15,14 @@
   - [[Staff Commands]]
   - [[Other Commands]]
 ## Guides
-  - [[Installation]]
   - [[Database Migration]]
   - [[UUID Creators]]
-  - [[Configuring Servers]]
 ## Considerations
   - [[Mojang API]]
   - [[Profile Conflicts]]
 ## API
   - [[Basic API Information]]
   - [[API Events]]
-## Useful stuff
+## Reference
   - [[Config]]
   - [[Messages]]

@@ -9,7 +9,7 @@
 #  This file contains all of the messages used by the plugin, you are welcome to fit it to your needs.
 #  The messages can be written both in the legacy format and in the MiniMessage format. For example, the following message is completely valid: <bold>&aReloaded!</bold>
 #  You can find more information about LibreLogin on the github page:
-#  https://github.com/kyngs/LibreLogin
+#  https://github.com/MiguVerse/LibreLoginNext
 
 # This actionbar is displayed when the player is prompted to login. Make sure that you have use-action-bar set to true in the configuration.
 action-bar-login="&e/login &b<password>"
@@ -154,7 +154,7 @@ error-wrong-mail-verify="Wrong verification code!"
 error-wrong-password-reset="Wrong password reset code!"
 # This message is displayed when the player executes /librelogin about.
 # !! Clearing this message, or somehow making the command unexecutable is not only cringe, but also considered a violation of the license. !!
-info-about="This server is running FOSS authentication plugin, LibreLogin.\nVersion: %version%\nAuthors: kyngs, and other contributors\nSource: https://github.com/kyngs/LibreLogin\nLicense: Mozilla Public License 2.0"
+info-about="This server is running FOSS authentication plugin, LibreLogin.\nVersion: %version%\nAuthors: kyngs, and other contributors\nSource: https://github.com/MiguVerse/LibreLoginNext\nLicense: Mozilla Public License 2.0"
 # This message is displayed when the player has alts.
 info-alts="There are %count% players with the same IP address:"
 # This message is displayed when the player has alts.
@@ -220,16 +220,16 @@ kick-already-connected="You are already connected!"
 # This message is displayed when the player is kicked because they authorize with wrong password.
 kick-error-password-wrong="Wrong password!"
 # This message is displayed when the player's username is not allowed.
-# See https://github.com/kyngs/LibreLogin/wiki/Name-Validation for more information.
+# See https://github.com/MiguVerse/LibreLoginNext/wiki/Name-Validation for more information.
 kick-illegal-username="You have illegal characters in your username or/and your username is longer than 16 characters!"
 # This message is displayed when the player's username is not in the correct case.
-# See https://github.com/kyngs/LibreLogin/wiki/Name-Validation for more information.
+# See https://github.com/MiguVerse/LibreLoginNext/wiki/Name-Validation for more information.
 kick-invalid-case-username="Please, change your username to &c%username%"
 # This message is displayed when the player's IP has reached the maximum amount of accounts.
 # See the configuration key "ip-limit" for more information.
 kick-ip-limit="You have reached the maximum amount of accounts per IP!"
 # This occurs, when there is a profile conflict.
-# See https://github.com/kyngs/LibreLogin/wiki/Profile-Conflicts for more information.
+# See https://github.com/MiguVerse/LibreLoginNext/wiki/Profile-Conflicts for more information.
 kick-name-mismatch="Oh no! It looks like an premium user with activated auto login changed their nickname to %nickname%, therefore there are 2 colliding accounts. Please contact support immediately."
 # This message is displayed when the player is kicked because there is not any limbo available.
 kick-no-limbo="There's no available limbo to connect you to. Please try again later. If you're the server administrator, please install NanoLimboPlugin."

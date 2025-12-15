@@ -1,4 +1,4 @@
-LibreLogin allows autologin for premium players.
+LibreLoginNext allows autologin for premium players.
 
 ## Enable it
 Use the `/premium <password>` command to enable it 

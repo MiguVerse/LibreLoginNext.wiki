@@ -1,5 +1,5 @@
 # Migrations implemented
-*If your old plugin is not supported (yet), please register as some random user with the password "testpassword", and then send me the MySQL DB row of that player to my PMs on Discord.*
+*If your old plugin is not supported (yet), please register as some random user with the password "testpassword", and then send me the MySQL DB row of that player through an issue., I will try to implement support for it.*
 
 - [x] JPremium SHA256
 - [x] AuthMe BCrypt
@@ -16,12 +16,12 @@ This is a quick guide to explain how to migrate databases
 Locate the following section in config.conf and fill it out:
 ```hocon
 # This is used for migrating the database from other plugins.
-# Please see the wiki for further information: https://github.com/kyngs/LibreLogin/wiki/Database-Migration
+# Please see the wiki for further information: https://github.com/MiguVerse/LibreLoginNext/wiki/Database-Migration
 migration {
     old-database {
         mysql {
             # The name of the database.
-            database=librelogin
+            database=libreloginnext
             # The host of the database.
             host=localhost
             # The maximum lifetime of a database connection in milliseconds. Don't touch this if you don't know what you're doing.
@@ -48,8 +48,8 @@ migration {
     # authme-sqlite - Can convert from SQLite AuthMe BCrypt and SHA256
     # aegis-mysql - Can convert from MySQL Aegis BCrypt
     # dba-mysql - Can convert from MySQL DynamicBungeeAuth, which was configured to use SHA-512
-    # librelogin-mysql - Can convert from MySQL LibreLogin, useful for migrating to a different database
-    # librelogin-sqlite - Can convert from SQLite LibreLogin, useful for migrating to a different database
+    # libreloginnext-mysql - Can convert from MySQL LibreLoginNext (or LibreLogin), useful for migrating to a different database
+    # libreloginnext-sqlite - Can convert from SQLite LibreLoginNext (or LibreLogin), useful for migrating to a different database
     type=authme-sqlite
 }
 ```
