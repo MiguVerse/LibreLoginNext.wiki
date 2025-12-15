@@ -6,37 +6,36 @@ LibreLoginNext offers a vast API, which allows you to fit LibreLoginNext exactly
 ## Adding the repository
 ### Gradle (KTS):
 ```gradle
-maven("https://repo.kyngs.xyz/public")
+maven("https://jitpack.io")
 ```
 ### Gradle (Groovy):
 ```gradle
 maven {
-    url "https://repo.kyngs.xyz/public"
+    url "https://jitpack.io"
 }
 ```
 ### Maven:
 ```xml
 <repository>
-  <id>kyngs-repo-public</id>
-  <name>Repository</name>
-  <url>https://repo.kyngs.xyz/public</url>
+  <id>jitpack.io</id>
+  <url>https://jitpack.io</url>
 </repository>
 ```
 ## Adding the artifact
-**Substitute \<version> for the version you want to depend on.** [You can browse available **releases** here](https://repo.kyngs.xyz/#/releases/xyz/kyngs/librelogin/API), [or you can browse available **snapshots** (dev builds) here.](https://repo.kyngs.xyz/#/snapshots/xyz/kyngs/librelogin/API)
+**Substitute \<version> for the version you want to depend on.** [You can browse available versions here](https://jitpack.io/#MiguVerse/LibreLoginNext). You can use release tags (e.g., `0.25.0`), branch names with `-SNAPSHOT` suffix (e.g., `master-SNAPSHOT`), or specific commit hashes.
 ### Gradle (KTS):
 ```gradle
-compileOnly("xyz.kyngs.librelogin:API:<version>")
+compileOnly("com.github.MiguVerse:LibreLoginNext:<version>")
 ```
 ### Gradle (Groovy):
 ```gradle
-compileOnly "xyz.kyngs.librelogin:API:<version>"
+compileOnly "com.github.MiguVerse:LibreLoginNext:<version>"
 ```
 ### Maven
 ```xml
 <dependency>
-  <groupId>xyz.kyngs.librelogin</groupId>
-  <artifactId>API</artifactId>
+  <groupId>com.github.MiguVerse</groupId>
+  <artifactId>LibreLoginNext</artifactId>
   <version><version></version>
   <scope>provided</scope>
 </dependency>
