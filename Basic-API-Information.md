@@ -1,7 +1,5 @@
 LibreLoginNext offers a vast API, which allows you to fit LibreLoginNext exactly to your needs. If you are clueless about what something does, fill up an issue, and I will try to answer it ASAP.
 
-> This is currently in development, actually we don't offer an API, this page is as reference based on the old LibreLogin API, but it will be updated soon.
-
 # Obtaining
 ## Adding the repository
 ### Gradle (KTS):
@@ -25,17 +23,17 @@ maven {
 **Substitute \<version> for the version you want to depend on.** [You can browse available versions here](https://jitpack.io/#MiguVerse/LibreLoginNext). You can use release tags (e.g., `0.25.0`), branch names with `-SNAPSHOT` suffix (e.g., `master-SNAPSHOT`), or specific commit hashes.
 ### Gradle (KTS):
 ```gradle
-compileOnly("com.github.MiguVerse:LibreLoginNext:<version>")
+compileOnly("com.github.MiguVerse.LibreLoginNext:API:<version>")
 ```
 ### Gradle (Groovy):
 ```gradle
-compileOnly "com.github.MiguVerse:LibreLoginNext:<version>"
+compileOnly "com.github.MiguVerse.LibreLoginNext:API:<version>"
 ```
 ### Maven
 ```xml
 <dependency>
-  <groupId>com.github.MiguVerse</groupId>
-  <artifactId>LibreLoginNext</artifactId>
+  <groupId>com.github.MiguVerse.LibreLoginNext</groupId>
+  <artifactId>API</artifactId>
   <version><version></version>
   <scope>provided</scope>
 </dependency>
