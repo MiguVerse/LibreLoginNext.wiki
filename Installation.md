@@ -25,7 +25,7 @@ A message like this will print to the console:
 
 # Limbo
 You need to choose and secure your Limbo. Most people use standard Minecraft servers as a limbo, this is insecure, overkill, and can't hold many players.
-I recommend [NanoLimbo](https://www.spigotmc.org/resources/nanolimbo-1-8-1-18.86198/) as a Limbo server, it is lightweight, configurable, and can hold hundreds if not thousands of players.
+I recommend [PicoLimbo](https://picolimbo.quozul.dev/) for a lightweight future-proof limbo, and [Limbo](https://www.spigotmc.org/resources/limbo-standalone-server-lightweight-solution-for-afk-or-waiting-rooms-in-your-server-network.82468/) for a full-featured and well-established limbo.
 
 # Migration
 **This is an essential step so that your players do not lose their data.**
